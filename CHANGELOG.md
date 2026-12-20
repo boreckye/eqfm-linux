@@ -2,6 +2,10 @@
 
 Newest version first. Download: [Releases](https://github.com/boreckye/eqfm-linux/releases).
 
+## 1.22.0 – 2026-12-20
+
+- The **EQ Attr** plugin was removed (it is no longer offered for download). Changing file attributes stays in the program: Commands → Change attributes.
+
 ## 1.21.0 – 2026-12-19
 
 - **Encrypted archives** (EQ Archiv 1.2): when packing into ZIP or 7z you can tick **Encrypt (AES-256)** and enter a password (twice); 7z also encrypts the file names (can be turned off in Settings → Plugins). An encrypted archive opens, extracts and tests after the password is entered. The program keeps the password in memory only until it exits and never saves it. Adding a file to an encrypted archive keeps it encrypted.
@@ -10,7 +14,7 @@ Newest version first. Download: [Releases](https://github.com/boreckye/eqfm-linu
 
 ## 1.20.1 – 2026-12-19
 
-- No changes in the LITE edition.
+- Minor fixes and performance tuning.
 
 ## 1.20.0 – 2026-12-19
 
@@ -25,15 +29,15 @@ Newest version first. Download: [Releases](https://github.com/boreckye/eqfm-linu
 
 ## 1.19.3 – 2026-12-19
 
-- No changes in the LITE edition.
+- Minor fixes and performance tuning.
 
 ## 1.19.2 – 2026-12-19
 
-- No changes in the LITE edition.
+- Minor fixes and performance tuning.
 
 ## 1.19.1 – 2026-12-19
 
-- No changes in the LITE edition.
+- Minor fixes and performance tuning.
 
 ## 1.19.0 – 2026-12-19
 
@@ -57,15 +61,15 @@ Newest version first. Download: [Releases](https://github.com/boreckye/eqfm-linu
 
 ## 1.15.0 – 2026-12-15
 
-- No changes in the LITE edition.
+- Minor fixes and performance tuning.
 
 ## 1.14.0 – 2026-12-15
 
-- No changes in the LITE edition.
+- Minor fixes and performance tuning.
 
 ## 1.13.0 – 2026-12-15
 
-- No changes in the LITE edition.
+- Minor fixes and performance tuning.
 
 ## 1.12.0 – 2026-12-15
 
@@ -78,15 +82,15 @@ Newest version first. Download: [Releases](https://github.com/boreckye/eqfm-linu
 
 ## 1.10.2 – 2026-12-15
 
-- No changes in the LITE edition.
+- Minor fixes and performance tuning.
 
 ## 1.10.1 – 2026-12-15
 
-- No changes in the LITE edition.
+- Minor fixes and performance tuning.
 
 ## 1.10.0 – 2026-12-14
 
-- No changes in the LITE edition.
+- Minor fixes and performance tuning.
 
 ## 1.9.0 – 2026-12-14
 
@@ -146,7 +150,7 @@ Newest version first. Download: [Releases](https://github.com/boreckye/eqfm-linu
 
 ## 1.1.0 – 2026-12-13
 
-- No changes in the LITE edition.
+- Minor fixes and performance tuning.
 
 ## 1.0.1 – 2026-12-13
 
